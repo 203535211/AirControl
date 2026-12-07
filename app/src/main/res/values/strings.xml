@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">远程相机（局域网版）</string>
+    <string name="title_main">远程相机 · 局域网测试版</string>
+    <string name="desc_main">同一 WiFi 下，一台手机开相机推流，另一台手机远程看画面、拍照。</string>
+    <string name="btn_host">我是被控端：开相机推流</string>
+    <string name="btn_viewer">我是控制端：看对方相机</string>
+    <string name="hint_main">仅限局域网测试，不走外网，不上传任何画面到服务器。</string>
+</resources>
